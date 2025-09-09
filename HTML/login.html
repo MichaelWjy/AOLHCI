@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="icon" href="../img/logo.png">
+    <link rel="stylesheet" href="../CSS/login.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Bodoni:ital,wght@0,400..700;1,400..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <nav class="web">
+        <div class="logo">
+          <img src="../img/logo.png" alt="">DiamondCut Motors
+        </div>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="product.html">Cars</a></li>
+            <li><a href="showroom.html">Showroom</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="login.html">Account</a></li>
+        </ul>
+    </nav>
+    <div class="off-screen">
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="product.html">Product</a></li>
+            <li><a href="showroom.html">Showroom</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="login.html">Account</a></li>
+        </ul>
+    </div>
+    <nav class="mobile">
+      <div class="ham">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+    
+    <div class="mid">
+        <form id="form" action="home.html">
+            <img src="../img/logo.png" alt="" >
+            <div class="input-box">
+              <input id="username" name="username" type="text" placeholder=""/>
+              <label for="username">Username</label>
+              <div class="error"></div>
+            </div>
+
+            <div class="input-box">
+              <input id="email" name="email" type="text" placeholder=""/>
+              <label for="email">Email</label>
+              <div class="error"></div>
+            </div>
+
+            <div class="input-box">
+              <input id="phone" name="phone" type="text" placeholder/>
+              <label for="phone">Phone Number</label>
+              <div class="error"></div>
+            </div>
+
+            <div class="input-box">
+              <input id="password" name="password" type="Password" placeholder/>
+              <label for="password">Password</label>
+              <div class="error"></div>
+            </div>
+
+            <div class="input-box">
+              <input id="confPass" name="confPass" type="password" placeholder=""/>
+              <label for="password">Confirm Password</label>
+              <div class="error"></div>
+            </div>
+
+            <div class="field-group">
+              <input type="checkbox" name="checkbox" id="terms" class="checkbox-field" required/>
+              <label for="terms" class="checkbox-label"><a href="terms.html">I agree with terms and conditions</a></label>
+            </div>
+            <div class="button">
+              <button type="submit">Create</button>
+            </div>
+        </form>
+    </div>
+    <footer>
+      <ul>
+          <li><a href="https://www.instagram.com/michael.wijaya25/"><img src="../img/ig.png" alt=""> @DCMotors</a></li>
+          <li><a href="https://www.instagram.com/michael.wijaya25/"><img src="../img/icons8-gmail-64.png" alt="">dcmotors@gmail.com</a></li>
+          <li><a href="https://www.instagram.com/michael.wijaya25/"><img src="../img/tiktok.png" alt="">@DCMotors</a></li>
+      </ul>
+      <ul class="footer2">
+          <li><a href="https://www.instagram.com/michael.wijaya25/"><img src="../img/youtube.png" alt="">@DCMotors</a></li>
+          <li><a href="https://www.instagram.com/michael.wijaya25/"><img src="../img/icons8-twitterx-50.png" alt="">@DCMotors</a></li>
+      </ul>
+  </footer>
+
+    
+    <script src="../JS/login.js"></script>
+    <script src="../JS/burger.js"></script>
+</body>
+</html>
